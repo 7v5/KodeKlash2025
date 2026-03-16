@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{706B95B6-19E4-49AC-BC02-0C6899E72253}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_2DMovement</RootNamespace>
+    <AssemblyName>2DMovement</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>_2DMovement.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Win32.Registry, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Win32.Registry.4.7.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.2.2.1\lib\net472\NAudio.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Asio, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.Asio.2.2.1\lib\netstandard2.0\NAudio.Asio.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Core, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.Core.2.2.1\lib\netstandard2.0\NAudio.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Midi, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.Midi.2.2.1\lib\netstandard2.0\NAudio.Midi.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Wasapi, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.Wasapi.2.2.1\lib\netstandard2.0\NAudio.Wasapi.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.WinForms, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.WinForms.2.2.1\lib\net472\NAudio.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.WinMM, Version=2.2.1.0, Culture=neutral, PublicKeyToken=e279aa5131008a41, processorArchitecture=MSIL">
+      <HintPath>..\packages\NAudio.WinMM.2.2.1\lib\netstandard2.0\NAudio.WinMM.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Security.AccessControl, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.6.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Armoury.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Armoury.Designer.cs">
+      <DependentUpon>Armoury.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeathScreen.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DeathScreen.Designer.cs">
+      <DependentUpon>DeathScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Game.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game.Designer.cs">
+      <DependentUpon>Game.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Info.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Info.Designer.cs">
+      <DependentUpon>Info.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu.Designer.cs">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SkillControls.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SkillControls.Designer.cs">
+      <DependentUpon>SkillControls.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Armoury.resx">
+      <DependentUpon>Armoury.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeathScreen.resx">
+      <DependentUpon>DeathScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Game.resx">
+      <DependentUpon>Game.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Info.resx">
+      <DependentUpon>Info.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu.resx">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkillControls.resx">
+      <DependentUpon>SkillControls.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Resources\Thumbs.db" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Star_.svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 132930.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badArrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badArrowLOWQUAL.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\badArrowLOWQUAL_COLL.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainMenuSwirl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainMenuTextShadow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pauseButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skillPointSwirl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armourySwirl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armouryConfirmButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainMenuButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armouryMainMenuButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armourySelectButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armourySelectedButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\armouryConfirmedButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zombie.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plrSNIPER.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plrSHOTGUN.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plrAR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deathBackground.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exitButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\textShadow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\youDied.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finalLevel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finalScore.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zombieKilled.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deathBackgroundFINAL.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grassTile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bossZombie.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\berryBush.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grassNew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1746977384045.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1746987580802.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1746987974469.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\leafTexture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\playerAR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\playerShotgun.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\playerSniper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\zombieNew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\heal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doubleFireRate2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\doubleDamage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bulletPowerup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\emptyImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tree.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unBerryBush.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notificationExclamation.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\treeFinal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bgm.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bgm1.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bgm2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bgm3.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bgm4.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skillMinus.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skillPlus.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\levelup.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\playerHit.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\powerup.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shotgun.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ar.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sniper2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lose.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shotgunArmoury.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arArmoury.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sniperArmoury.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\infoButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\infoSwirl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\levelup2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\playerHit2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\powerUp2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lose2.wav" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
